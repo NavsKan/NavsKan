@@ -1,7 +1,7 @@
 # Navjot Singh Kandhari
 
 B.Tech CSE (Blockchain Technology), VIT Vellore. I build systems that explain
-themselves: kernel-crash analysis, physics-augmented ML, and small products I
+themselves: kernel-crash analysis, applied ML, and small products I
 actually use.
 
 Currently in my fifth semester, working across systems, applied ML and
@@ -13,8 +13,6 @@ runs".
 - **KCRA** — an offline pipeline that turns a saved Linux kernel crash into a
   verified root cause. The model is a planner with a fixed query schema, not an
   oracle; every claim traces back to a recorded query and a QEMU replay.
-- **PAC-1DCNN** — a dual-stream 1D-CNN with a physics-derived residual filter for
-  bearing-fault classification, evaluated under leakage-free protocols.
 - **Dot Journal** — a bullet-journal task log shipped as an Android app with a
   synced web client. Tasks belong to one date forever; moving one is deliberate.
 
